@@ -23,7 +23,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: "username=pal-adarsh&layout=compact&theme=transparent&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=10"
+          options: "username=pal-adarsh&layout=compact&theme=transparent&hide_border=true&bg_color=090C18&title_color=FFD166&text_color=F2F6FF&langs_count=10&card_width=340"
           path: profile/top-langs.svg
 
       - name: Commit and push if changed

@@ -15,7 +15,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: "user=pal-adarsh&theme=highcontrast&hide_border=true&background=0D1117&ring=A78BFA&fire=F97316&currStreakNum=FFFFFF&sideNums=A78BFA&currStreakLabel=06B6D4&sideLabels=C9D1D9"
+          options: "user=pal-adarsh&theme=highcontrast&hide_border=true&background=090C18&ring=5CE1E6&fire=FFD166&currStreakNum=F2F6FF&sideNums=FFD166&currStreakLabel=5CE1E6&sideLabels=A9B8D6"
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
