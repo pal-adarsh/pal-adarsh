@@ -71,21 +71,20 @@ def longest_streak(days):
 # ── Trophies ───────────────────────────────────────────────────────────────
 def trophy(slug, label, value, unit, goals, color, seed):
     """An orbit that fills up as the value moves towards the next goal."""
-    w, h, gap = 272, 236, 8
+    w, h, gap, cx, cy, r = 126, 142, 6, 63, 47, 33
     level = sum(value >= g for g in goals)
     top = level == len(goals)
     done = 1 if top else value / goals[level]
     a = math.tau * min(done, .9999) - math.pi / 2
-    x, y, r = 136 + 60 * math.cos(a), 82 + 60 * math.sin(a), 60
-    arc = f'M136,22 A{r},{r} 0 {int(done > .5)} 1 {x:.1f},{y:.1f}'
-    pips = "".join(f'<circle cx="{136 + (k - (len(goals) - 1) / 2) * 15:.1f}" cy="219" r="4" fill="{color if k < level else EDGE}"/>' for k in range(len(goals)))
-    body = f'''{panel(w, h, 18, 26, seed, 150)}
-<defs><radialGradient id="h"><stop offset="0" stop-color="{color}" stop-opacity=".22"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient></defs>
-<circle cx="136" cy="82" r="78" fill="url(#h)"/><circle cx="136" cy="82" r="{r}" fill="none" stroke="{EDGE}" stroke-width="5"/>
-<path d="{arc}" fill="none" stroke="{color}" stroke-width="5" stroke-linecap="round"/><circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="{color}" stroke="{PANEL}" stroke-width="3"/>
-{text(136, 91 if not unit else 88, f"{value:,}", 34, STAR, HEAD, 700, "middle")}{text(136, 108, unit, 14, MUTE, BODY, 400, "middle") if unit else ""}
-{text(136, 176, label, 21, STAR, HEAD, 700, "middle")}
-{text(136, 200, "Every goal reached" if top else f"Next goal: {goals[level]:,}", 15, color, BODY, 600, "middle")}{pips}'''
+    x, y = cx + r * math.cos(a), cy + r * math.sin(a)
+    arc = f'M{cx},{cy - r} A{r},{r} 0 {int(done > .5)} 1 {x:.1f},{y:.1f}'
+    pips = "".join(f'<circle cx="{cx + (k - (len(goals) - 1) / 2) * 9:.1f}" cy="131" r="2.4" fill="{color if k < level else EDGE}"/>' for k in range(len(goals)))
+    body = f'''{panel(w, h, 12, 14, seed, 88)}
+<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}" fill-opacity=".09" stroke="{EDGE}" stroke-width="3.5"/>
+<path d="{arc}" fill="none" stroke="{color}" stroke-width="3.5" stroke-linecap="round"/><circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{color}" stroke="{PANEL}" stroke-width="2"/>
+{text(cx, cy + 7, f"{value:,}", 19, STAR, HEAD, 700, "middle")}
+{text(cx, 102, label, 13, STAR, HEAD, 700, "middle")}
+{text(cx, 119, "Every goal reached" if top else f"Next goal: {goals[level]:,}", 11, color, BODY, 600, "middle")}{pips}'''
     save(OUT / f"trophy-{slug}.svg", w, h + gap, f"{label}: {value:,} {unit}".strip(), body)
 
 

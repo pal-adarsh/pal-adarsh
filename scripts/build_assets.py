@@ -19,8 +19,8 @@ HEAD = "'Century Gothic','Avenir Next',Futura,'Segoe UI',Helvetica,Arial,sans-se
 BODY = "'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif"
 
 # ── Content ────────────────────────────────────────────────────────────────
-SECTIONS = ["Home planet", "Trophy cabinet", "A year as a galaxy", "Worlds I've built",
-            "Hackathon wins", "Mission control", "Instruments", "Beyond the screen"]
+SECTIONS = ["Home planet", "Worlds I've built", "Hackathon wins", "Instruments",
+            "Mission control", "Trophy cabinet", "A year as a galaxy", "Beyond the screen"]
 
 PROJECTS = [  # slug, name, planet, accent, description, tech
     ("recipeos", "RecipeOS", "lava", "#FF9A5C",

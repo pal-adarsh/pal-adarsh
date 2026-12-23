@@ -17,7 +17,7 @@
 
 </div>
 
-<br/>
+<br/><br/><br/>
 
 <img width="100%" src="./assets/sign-1.svg" alt="Home planet: about me" />
 
@@ -29,48 +29,9 @@ I'm a final-year **Computer Engineering** student at LTCoE, University of Mumbai
 - 🤝 **Happy to team up on:** full stack apps, AI tools, 3D web experiences, and open source for Indian problems
 - 💬 **Ask me about:** React, Next.js, Node.js, Supabase, Clerk or Python
 
-<br/>
+<br/><br/><br/>
 
-<img width="100%" src="./assets/sign-2.svg" alt="Trophy cabinet: GitHub trophies and achievements" />
-
-<div align="center">
-
-<img width="250" src="./profile/trophy-contributions.svg" alt="Contributions, all time" />
-<img width="250" src="./profile/trophy-streak.svg" alt="Longest streak, in days" />
-<img width="250" src="./profile/trophy-active.svg" alt="Active days, all time" />
-<img width="250" src="./profile/trophy-busiest.svg" alt="Most contributions in one day" />
-<img width="250" src="./profile/trophy-repos.svg" alt="Public repositories" />
-<img width="250" src="./profile/trophy-languages.svg" alt="Languages used across repositories" />
-
-**GitHub achievements unlocked**
-
-<a href="https://github.com/pal-adarsh?tab=achievements"><img width="100%" src="./profile/achievements.svg" alt="My GitHub achievements, including Pull Shark, Quickdraw and YOLO" /></a>
-
-</div>
-
-<br/>
-
-<img width="100%" src="./assets/sign-3.svg" alt="A year as a galaxy: GitHub activity" />
-
-<div align="center">
-
-<img width="100%" src="./profile/galaxy.svg" alt="The past year of contributions drawn as a spiral galaxy, one star per day" />
-
-<img height="170" src="./profile/streak.svg" alt="GitHub streak" />
-<img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pal-adarsh/pal-adarsh/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/pal-adarsh/pal-adarsh/output/github-contribution-grid-snake.svg" alt="A snake eating Adarsh's contribution graph" />
-</picture>
-
-</div>
-
-<br/>
-
-<img width="100%" src="./assets/sign-4.svg" alt="Worlds I've built: featured projects" />
+<img width="100%" src="./assets/sign-2.svg" alt="Worlds I've built: featured projects" />
 
 <div align="center">
 
@@ -94,9 +55,9 @@ I'm a final-year **Computer Engineering** student at LTCoE, University of Mumbai
 
 [See every project on my portfolio →](https://www.adarshpal.me/projects)
 
-<br/>
+<br/><br/><br/>
 
-<img width="100%" src="./assets/sign-5.svg" alt="Hackathon wins" />
+<img width="100%" src="./assets/sign-3.svg" alt="Hackathon wins" />
 
 <div align="center">
 
@@ -107,23 +68,9 @@ I'm a final-year **Computer Engineering** student at LTCoE, University of Mumbai
 
 </div>
 
-<br/>
+<br/><br/><br/>
 
-<img width="100%" src="./assets/sign-6.svg" alt="Mission control: campus leadership" />
-
-| Role | Where | When |
-|:--|:--|:--|
-| 👑 **President** | Computer Society of India (CSI), LTCoE | 2025 to now |
-| 🌐 **Organizer** | GDG on Campus, LTCoE | 2025 to now |
-| 🎪 **Lead Web Developer** | Zephyr Fest 2026, LTCoE | Dec 2025 to Feb 2026 |
-| ⚙️ **Technical Secretary** | CESA, LTCoE | 2025 to 2026 |
-| 🎤 **Event Head** | CSI, LTCoE | 2025 to 2026 |
-| 🧭 **Tech Lead** | GDG on Campus, LTCoE | 2025 to 2026 |
-| 📣 **Social Media Coordinator** | IIC Club | 2024 to 2025 |
-
-<br/>
-
-<img width="100%" src="./assets/sign-7.svg" alt="Instruments: tech stack" />
+<img width="100%" src="./assets/sign-4.svg" alt="Instruments: tech stack" />
 
 <div align="center">
 
@@ -141,7 +88,60 @@ I'm a final-year **Computer Engineering** student at LTCoE, University of Mumbai
 
 </div>
 
-<br/>
+<br/><br/><br/>
+
+<img width="100%" src="./assets/sign-5.svg" alt="Mission control: campus leadership" />
+
+| Role | Where | When |
+|:--|:--|:--|
+| 👑 **President** | Computer Society of India (CSI), LTCoE | 2025 to now |
+| 🌐 **Organizer** | GDG on Campus, LTCoE | 2025 to now |
+| 🎪 **Lead Web Developer** | Zephyr Fest 2026, LTCoE | Dec 2025 to Feb 2026 |
+| ⚙️ **Technical Secretary** | CESA, LTCoE | 2025 to 2026 |
+| 🎤 **Event Head** | CSI, LTCoE | 2025 to 2026 |
+| 🧭 **Tech Lead** | GDG on Campus, LTCoE | 2025 to 2026 |
+| 📣 **Social Media Coordinator** | IIC Club | 2024 to 2025 |
+
+<br/><br/><br/>
+
+<img width="100%" src="./assets/sign-6.svg" alt="Trophy cabinet: GitHub trophies and achievements" />
+
+<div align="center">
+
+<img width="126" src="./profile/trophy-contributions.svg" alt="Contributions, all time" />
+<img width="126" src="./profile/trophy-streak.svg" alt="Longest streak, in days" />
+<img width="126" src="./profile/trophy-active.svg" alt="Active days, all time" />
+<img width="126" src="./profile/trophy-busiest.svg" alt="Most contributions in one day" />
+<img width="126" src="./profile/trophy-repos.svg" alt="Public repositories" />
+<img width="126" src="./profile/trophy-languages.svg" alt="Languages used across repositories" />
+
+**GitHub achievements unlocked**
+
+<a href="https://github.com/pal-adarsh?tab=achievements"><img width="560" src="./profile/achievements.svg" alt="My GitHub achievements, including Pull Shark, Quickdraw and YOLO" /></a>
+
+</div>
+
+<br/><br/><br/>
+
+<img width="100%" src="./assets/sign-7.svg" alt="A year as a galaxy: GitHub activity" />
+
+<div align="center">
+
+<img width="100%" src="./profile/galaxy.svg" alt="The past year of contributions drawn as a spiral galaxy, one star per day" />
+
+<img height="170" src="./profile/streak.svg" alt="GitHub streak" />
+<img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pal-adarsh/pal-adarsh/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/pal-adarsh/pal-adarsh/output/github-contribution-grid-snake.svg" alt="A snake eating Adarsh's contribution graph" />
+</picture>
+
+</div>
+
+<br/><br/><br/>
 
 <img width="100%" src="./assets/sign-8.svg" alt="Beyond the screen: hobbies" />
 
@@ -150,7 +150,7 @@ I'm a final-year **Computer Engineering** student at LTCoE, University of Mumbai
 - 🧊 **Rubik's cube.** Looks impossible until you know the moves.
 - 🧘 **Meditation.** Sit down, breathe out, let the noise settle.
 
-<br/>
+<br/><br/><br/>
 
 <div align="center">
 
